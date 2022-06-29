@@ -1,7 +1,3 @@
-# Public API - CRMNEXT
-
-### A project for anyone making an onboarding project in CRMNEXT
-
 Feedback and questions are welcome - thedevdesigner@gmail.com.
 If you would like some endpoints to be added, specific to your own project, you can add it as an Issue - with elaborate description.
 
